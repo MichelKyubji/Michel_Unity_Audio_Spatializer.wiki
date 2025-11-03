@@ -1,3 +1,3 @@
 Welcome to the Michel_Unity_Audio_Spatializer wiki!
 
-[Applications](/Applications)
+[Applications](/MichelKyubji/Michel_Unity_Audio_Spatializer/wiki/Applications)
